@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+    font-family: poppins;
+}
+
+.nav{
+  /* background: rgb(29,200,253);
+background: linear-gradient(90deg, rgba(29,200,253,1) 0%, rgba(188,242,255,1) 0%, rgba(200,246,255,1) 100%, rgba(196,255,254,1) 100%, rgba(255,255,255,1) 100%); */
+background: #A1FFCE;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, rgb(141, 255, 190), #A1FFCE);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, rgb(181, 255, 181), #A1FFCE); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+@keyframes fadeIn {
+from {
+  opacity: 0;
+  transform: scale(0.95) translateY(-10px);
+}
+to {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+}
+
+.animate-fadeIn {
+animation: fadeIn 0.3s ease-out forwards;
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+}
+
+.scrollbar-thumb-gray-300 {
+  scrollbar-color: #d1d5db transparent;
+}
+
+.scrollbar-track-gray-100 {
+  scrollbar-color: #d1d5db #f3f4f6;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3f4f6;
+}
+
+
+/* Optional additional styling */
+button {
+  outline: none;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+

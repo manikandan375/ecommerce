@@ -1,0 +1,323 @@
+import React, { useEffect, useState } from 'react';
+import axios from 'axios';
+import { useNavigate } from 'react-router-dom';
+import { useCart } from '../Context/CartContext';
+import Loading from '../Components/Loading';
+
+const UserProductCard = () => {
+  const [products, setProducts] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
+  const { cart, addToCart, removeFromCart } = useCart();
+  const navigate = useNavigate();
+  const [selectedWeights, setSelectedWeights] = useState({});
+  const [isOpen, setIsOpen] = useState({});
+
+  useEffect(() => {
+    const fetchProducts = async () => {
+      try {
+        setLoading(true);
+        const response = await axios.get('http://localhost:5000/products');
+        setProducts(response.data.slice(0, 15));
+        setTimeout(() => {
+          setLoading(false);
+        }, 500);
+      } catch (error) {
+        console.error('Error fetching products:', error);
+        setError('Failed to fetch products. Please try again later.');
+        setLoading(false);
+      }
+    };
+
+    fetchProducts();
+  }, []);
+
+  const measurementOptions = {
+    kg: [
+      { label: '100g', value: 0.1, multiplier: 0.4 },
+      { label: '250g', value: 0.25, multiplier: 0.5 },
+      { label: '500g', value: 0.5, multiplier: 1 },
+      { label: '1kg', value: 1, multiplier: 2 }
+    ],
+    liquid: [
+      { label: '100ml', value: 0.1, multiplier: 0.4 },
+      { label: '250ml', value: 0.25, multiplier: 0.5 },
+      { label: '500ml', value: 0.5, multiplier: 1 },
+      { label: '1L', value: 1, multiplier: 2 }
+    ]
+  };
+
+  const getOptions = (measureUnit) => {
+    return measurementOptions[measureUnit] || measurementOptions.kg;
+  };
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (!event.target.closest('.relative')) {
+        setIsOpen({});
+      }
+    };
+
+    document.addEventListener('click', handleClickOutside);
+    return () => {
+      document.removeEventListener('click', handleClickOutside);
+    };
+  }, []);
+
+  const handleProductClick = (id) => {
+    navigate(`/products/${id}`);
+  };
+
+  const formatPrice = (price) => {
+    return new Intl.NumberFormat('en-IN', {
+      style: 'currency',
+      currency: 'INR',
+      minimumFractionDigits: 0,
+      maximumFractionDigits: 0
+    }).format(price);
+  };
+
+  const handleAddToCart = (e, product) => {
+    e.stopPropagation();
+    const options = getOptions(product.measureUnit);
+    const selectedOption = selectedWeights[product.id] || options[0];
+    const calculatedPrice = Math.round(product.price * selectedOption.multiplier);
+    const productWithWeight = {
+      ...product,
+      basePrice: product.price,
+      selectedWeight: selectedOption.label,
+      price: calculatedPrice
+    };
+    addToCart(productWithWeight);
+  };
+
+  const handleRemoveFromCart = (e, product) => {
+    e.stopPropagation();
+    const selectedWeight = selectedWeights[product.id] || getOptions(product.measureUnit)[0];
+    const calculatedPrice = Math.round(product.price * selectedWeight.multiplier);
+    const productWithWeight = {
+      ...product,
+      basePrice: product.price,
+      selectedWeight: selectedWeight.label,
+      price: calculatedPrice
+    };
+    removeFromCart(productWithWeight);
+  };
+
+  const handleWeightChange = (e, productId) => {
+    e.stopPropagation();
+    const selectedValue = e.target.value;
+    
+    const weight = getOptions(products.find(p => p.id === productId).measureUnit).find(opt => opt.value === selectedValue);
+    if (weight) {
+      setSelectedWeights(prev => ({
+        ...prev,
+        [productId]: weight
+      }));
+    }
+  };
+
+  const getProductQuantity = (product) => {
+    const selectedWeight = selectedWeights[product.id]?.label || (product.measureUnit === 'liquid' ? '100ml' : '100g');
+    return cart
+      .filter(item =>
+        item.id === product.id &&
+        item.selectedWeight === selectedWeight
+      )
+      .reduce((total, item) => total + item.quantity, 0);
+  };
+
+  if (loading) {
+    return (
+      <div className="min-h-screen flex items-center justify-center">
+        <Loading />
+      </div>
+    );
+  }
+
+  if (error) {
+    return (
+      <div className="flex justify-center items-center min-h-screen">
+        <div className="text-red-500">{error}</div>
+      </div>
+    );
+  }
+
+  return (
+    <div className="container mx-auto px-4 lg:px-8 py-8">
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 justify-center shadow-md">
+        {products.length === 0 ? (
+          <div className="col-span-full text-center text-lg text-gray-600">
+            No products found
+          </div>
+        ) : (
+          products.map((product) => {
+            const quantity = getProductQuantity(product);
+            const isInCart = quantity > 0;
+
+            return (
+              <div
+                key={product.id}
+                className="card w-full p-4 h-full max-w-xs bg-white border border-transparent shadow-lg backdrop-blur-md rounded-lg text-center cursor-pointer transition-all duration-300 ease-in-out flex flex-col items-center justify-between font-bold text-black hover:border-black hover:transform hover:scale-[1.02] hover:shadow-xl mx-auto relative"
+                style={{ zIndex: isOpen[product.id] ? 40 : 1 }}
+                onClick={() => handleProductClick(product.id)}
+              >
+                {product.images && product.images.length > 0 && product.images[0].image ? (
+                  <div className="w-full h-28 relative">
+                    <img
+                      src={product.images[0].image}
+                      alt={product.name}
+                      className="w-full h-full object-contain rounded-md mb-4"
+                      onError={(e) => {
+                        e.target.onerror = null;
+                        e.target.src = '/images/placeholder.jpg';
+                      }}
+                    />
+                  </div>
+                ) : (
+                  <div className="w-full h-28 bg-gray-200 flex items-center justify-center rounded-md mb-4">
+                    No Image Available
+                  </div>
+                )}
+                
+                <div className="flex flex-col gap-2 w-full mb-2">
+                  <h5 className="text-md text-start font-semibold mt-2">{product.name}</h5>
+                  <div className="flex justify-between items-center w-full">
+                    <p className="text-md font-medium text-gray-800">
+                      {formatPrice(product.price * (selectedWeights[product.id]?.multiplier || getOptions(product.measureUnit)[0].multiplier))}
+                    </p>
+                    <div className="relative w-1/2" style={{ zIndex: isOpen[product.id] ? 50 : 1 }}>
+                      <button
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setIsOpen(prev => {
+                            const newState = {};
+                            Object.keys(prev).forEach(key => newState[key] = false);
+                            newState[product.id] = !prev[product.id];
+                            return newState;
+                          });
+                        }}
+                        className="w-full p-2 border rounded-md bg-white text-gray-800 flex justify-between items-center hover:border-gray-200 focus:outline-none focus:ring-2 focus:ring-gray-600"
+                      >
+                        <span className='font-semibold'>
+                          {selectedWeights[product.id]?.label || 
+                            (product.measureUnit === 'liquid' ? '100ml' : '100g')}
+                        </span>
+                        <span className="material-symbols-outlined">
+                          expand_more
+                        </span>
+                      </button>
+
+                      {isOpen[product.id] && (
+                        <div className="absolute right-0 mt-1 w-full bg-white border rounded-md shadow-lg z-50">
+                          {getOptions(product.measureUnit).map((option) => (
+                            <button
+                              key={option.value}
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                handleWeightChange({ 
+                                  stopPropagation: () => {},
+                                  target: { value: option.value } 
+                                }, product.id);
+                                setIsOpen(prev => ({ ...prev, [product.id]: false }));
+                              }}
+                              className="w-full px-4 py-2 text-left font-semibold hover:bg-gray-100 focus:outline-none focus:bg-gray-100"
+                            >
+                              {option.label}
+                            </button>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                </div>
+
+                {isInCart ? (
+                  <div className="flex justify-between items-center space-x-2 bg-white mb-4 w-full animate-fade-in-scale rounded-lg overflow-hidden">
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        const button = e.currentTarget;
+                        const circle = document.createElement('span');
+                        const diameter = Math.max(button.clientWidth, button.clientHeight);
+                        const radius = diameter / 2;
+                        circle.style.width = circle.style.height = `${diameter}px`;
+                        circle.style.left = `${e.clientX - button.offsetLeft - radius}px`;
+                        circle.style.top = `${e.clientY - button.offsetTop - radius}px`;
+                        circle.classList.add('absolute', 'animate-ripple', 'rounded-full', 'bg-black/10', 'pointer-events-none');
+                        const ripple = button.getElementsByClassName('animate-ripple')[0];
+                        if (ripple) ripple.remove();
+                        button.appendChild(circle);
+                        handleRemoveFromCart(e, product);
+                      }}
+                      className="relative overflow-hidden bg-gradient-to-r from-red-500 to-red-600 h-10 w-10 flex items-center justify-center border-0 text-white text-xl font-semibold transition-all duration-300 ease-in-out hover:from-red-600 hover:to-red-700 active:scale-95 animate-slide-up-fade"
+                    >
+                      <span className="animate-spin-fade">-</span>
+                    </button>
+                    <span className="px-4 h-10 min-w-[60px] flex items-center justify-center border border-gray-300 bg-white text-black font-semibold rounded-md animate-fade-in-scale">
+                      {quantity}
+                    </span>
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        const button = e.currentTarget;
+                        const circle = document.createElement('span');
+                        const diameter = Math.max(button.clientWidth, button.clientHeight);
+                        const radius = diameter / 2;
+                        circle.style.width = circle.style.height = `${diameter}px`;
+                        circle.style.left = `${e.clientX - button.offsetLeft - radius}px`;
+                        circle.style.top = `${e.clientY - button.offsetTop - radius}px`;
+                        circle.classList.add('absolute', 'animate-ripple', 'rounded-full', 'bg-black/10', 'pointer-events-none');
+                        const ripple = button.getElementsByClassName('animate-ripple')[0];
+                        if (ripple) ripple.remove();
+                        button.appendChild(circle);
+                        handleAddToCart(e, product);
+                      }}
+                      className="relative overflow-hidden bg-gradient-to-r from-green-500 to-green-600 h-10 w-10 flex items-center justify-center border-0 text-white text-xl font-semibold transition-all duration-300 ease-in-out hover:from-green-600 hover:to-green-700 active:scale-95 animate-slide-up-fade"
+                    >
+                      <span className="animate-spin-fade">+</span>
+                    </button>
+                  </div>
+                ) : (
+                  <button
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      const button = e.currentTarget;
+                      const circle = document.createElement('span');
+                      const diameter = Math.max(button.clientWidth, button.clientHeight);
+                      const radius = diameter / 2;
+                      circle.style.width = circle.style.height = `${diameter}px`;
+                      circle.style.left = `${e.clientX - button.offsetLeft - radius}px`;
+                      circle.style.top = `${e.clientY - button.offsetTop - radius}px`;
+                      circle.classList.add('absolute', 'animate-ripple', 'rounded-full', 'bg-white/30', 'pointer-events-none');
+                      const ripple = button.getElementsByClassName('animate-ripple')[0];
+                      if (ripple) ripple.remove();
+                      button.appendChild(circle);
+                      handleAddToCart(e, product);
+                    }}
+                    className="group relative w-full mb-2 mt-auto overflow-hidden rounded-lg bg-gradient-to-r from-blue-400 to-blue-600 px-4 py-1.5 text-white transition-all duration-500 ease-in-out hover:from-blue-500 hover:to-blue-500 active:scale-95 transform animate-fade-in-scale"
+                  >
+                    <div className="relative z-20 flex items-center justify-center gap-2 animate-slide-up-fade">
+                      <span className="font-bold tracking-wide transition-transform duration-300 group-hover:translate-x-1">
+                        Add
+                      </span>
+                      <span className="material-symbols-outlined text-xl transition-all duration-300 group-hover:rotate-12 animate-spin-fade">
+                        add_shopping_cart
+                      </span>
+                    </div>
+                  </button>
+                )}
+              </div>
+            );
+          })
+        )}
+      </div>
+    </div>
+  );
+};
+
+export default UserProductCard;

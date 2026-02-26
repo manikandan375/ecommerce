@@ -1,0 +1,1546 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Apples",
+      "price": 149,
+      "description": "Crisp and juicy organic apples, perfect for snacking or baking. These premium apples are sourced from sustainable farms and are guaranteed fresh.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://c4.wallpaperflare.com/wallpaper/596/219/680/nature-food-wallpaper-preview.jpg"
+        },
+        {
+          "image": "https://c4.wallpaperflare.com/wallpaper/207/1004/941/red-apples-fruit-basket-apple-fruits-wallpaper-preview.jpg"
+        },
+        {
+          "image": "https://c4.wallpaperflare.com/wallpaper/845/646/529/apples-still-life-fruit-food-wallpaper-preview.jpg"
+        }
+      ],
+      "category": "fruits",
+      "seller": "GreenGrocer",
+      "stock": 50,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Mahalingapuram",
+      "city": "pollachi",
+      "updatedAt": "2025-02-18T05:11:40.180Z",
+      "measureUnit": "kg"
+    },
+    {
+      "id": "2",
+      "name": "Bananas",
+      "price": 100,
+      "description": "Sweet and creamy organic bananas, great for smoothies and breakfast.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://c4.wallpaperflare.com/wallpaper/484/209/286/bananas-bunch-fruit-wallpaper-preview.jpg"
+        },
+        {
+          "image": "https://c4.wallpaperflare.com/wallpaper/844/612/50/bananas-fruit-food-wallpaper-preview.jpg"
+        }
+      ],
+      "category": "fruits",
+      "seller": "GreenGrocer",
+      "stock": 35,
+      "numOfReviews": 0,
+      "reviews": [],
+      "organic": true,
+      "location": "Gandhipuram",
+      "city": "coimbatore",
+      "updatedAt": {
+        "$date": "2025-02-17T09:46:22.261Z"
+      },
+      "measureUnit": "kg"
+    },
+    {
+      "id": "3",
+      "name": "Strawberries",
+      "price": 199,
+      "description": "Deliciously sweet and fragrant organic strawberries.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://c1.wallpaperflare.com/preview/579/565/245/fruits-strawberries-healthy-fresh.jpg"
+        },
+        {
+          "image": "https://www.villagesquare.in/wp-content/uploads/2022/07/Strawberry-01.jpg"
+        }
+      ],
+      "category": "fruits",
+      "seller": "Berrylicious",
+      "stock": 25,
+      "numOfReviews": 0,
+      "reviews": [],
+      "organic": true,
+      "location": "Samathur",
+      "city": "pollachi",
+      "measureUnit": "kg"
+    },
+    {
+      "id": "4",
+      "name": "Spinach",
+      "price": 150,
+      "description": "Fresh and tender organic spinach, packed with nutrients.",
+      "ratings": 5,
+      "images": [
+        {
+          "image": "https://c1.wallpaperflare.com/preview/158/999/779/bowl-green-healthy-leaf.jpg"
+        }
+      ],
+      "category": "vegetables",
+      "seller": "GreenGrocer",
+      "stock": 40,
+      "numOfReviews": 1,
+      "reviews": [],
+      "organic": true,
+      "location": "Adyar",
+      "city": "chennai",
+      "measureUnit": "kg"
+    },
+    {
+      "id": "5",
+      "name": "Carrots",
+      "price": 100,
+      "description": "Crunchy and sweet organic carrots, perfect for salads and snacks.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://w7.pngwing.com/pngs/720/73/png-transparent-carrot-vegetable-fruit-legume-carrot-food-tomato-onion-thumbnail.png"
+        }
+      ],
+      "category": "vegetables",
+      "seller": "GreenGrocer",
+      "stock": 60,
+      "numOfReviews": 0,
+      "reviews": [],
+      "organic": true,
+      "location": "RS puram",
+      "city": "coimbatore",
+      "measureUnit": "kg"
+    },
+    {
+      "id": "6",
+      "name": "Brown Rice",
+      "price": 449,
+      "description": "Wholesome and nutty organic brown rice, a healthy staple.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://images.onlymyhealth.com/imported/images/2024/June/26_Jun_2024/mn-brown-rice.jpg"
+        }
+      ],
+      "category": "Grains",
+      "seller": "HealthyGrains",
+      "stock": 30,
+      "numOfReviews": 0,
+      "reviews": [],
+      "organic": true,
+      "location": "T.nagar",
+      "city": "chennai",
+      "measureUnit": "kg"
+    },
+    {
+      "id": "7",
+      "name": "Quinoa",
+      "price": 59,
+      "description": "Protein-rich and versatile organic quinoa, perfect for salads and bowls.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://c4.wallpaperflare.com/wallpaper/225/574/453/food-grains-quinoa-spoon-wallpaper-preview.jpg"
+        }
+      ],
+      "category": "Grains",
+      "seller": "HealthyGrains",
+      "stock": 20,
+      "numOfReviews": 0,
+      "reviews": [],
+      "organic": true,
+      "location": "Ukkadam",
+      "city": "coimbatore",
+      "updatedAt": "2025-02-18T05:11:40.180Z",
+      "measureUnit": "kg"
+    },
+    {
+      "id": "8",
+      "name": "Eggs",
+      "price": 60,
+      "description": "Free-range organic eggs, a nutritious and delicious choice.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://img.freepik.com/premium-photo/eggs-white-background_104263-1820.jpg"
+        }
+      ],
+      "category": "Dairy",
+      "seller": "HappyFarm",
+      "stock": 45,
+      "numOfReviews": 0,
+      "reviews": [],
+      "organic": true,
+      "location": " Anna nagar",
+      "city": "chennai"
+    },
+    {
+      "id": "9",
+      "name": "Milk",
+      "price": 50,
+      "description": "Creamy and fresh organic milk from grass-fed cows.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://images.unsplash.com/photo-1635436338433-89747d0ca0ef?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTJ8fG1pbGt8ZW58MHx8MHx8fDA%3D"
+        }
+      ],
+      "category": "Dairy",
+      "seller": "HappyFarm",
+      "stock": 38,
+      "numOfReviews": 0,
+      "reviews": [],
+      "organic": true,
+      "location": "Peelamaedu",
+      "city": "coimbatore",
+      "measureUnit": "liquid"
+    },
+    {
+      "id": "10",
+      "name": "Apples",
+      "price": 110,
+      "description": "Crisp and juicy organic apples, perfect for snacking or baking. These premium apples are sourced from sustainable farms and are guaranteed fresh.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://images.immediate.co.uk/production/volatile/sites/10/2018/02/955f37aa-1ab9-445c-95a8-47129954f66e-2756327.jpg"
+        }
+      ],
+      "category": "fruits",
+      "seller": "GreenGrocer",
+      "stock": 50,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Meenkarai",
+      "city": "pollachi",
+      "updatedAt": "2025-02-18T05:11:40.180Z"
+    },
+    {
+      "id": "11",
+      "name": "Turmeric",
+      "price": 250,
+      "description": "High-quality organic turmeric powder with a rich aroma.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://c1.wallpaperflare.com/preview/660/28/882/turmeric-spice-curry-seasoning.jpg"
+        }
+      ],
+      "category": "Spices",
+      "seller": "SpiceWorld",
+      "stock": 40,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Mylapore",
+      "city": "chennai",
+      "measureUnit": "kg"
+    },
+    {
+      "id": "12",
+      "name": "Cinnamon",
+      "price": 300,
+      "description": "Aromatic organic cinnamon sticks for cooking and baking.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Cinnamomum_verum_spices.jpg/800px-Cinnamomum_verum_spices.jpg"
+        }
+      ],
+      "category": "Spices",
+      "seller": "SpiceWorld",
+      "stock": 35,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Vettaikaranpudur",
+      "city": "pollachi",
+      "measureUnit": "kg"
+    },
+    {
+      "id": "13",
+      "name": "Black Pepper",
+      "price": 400,
+      "description": "Premium quality organic black pepper with strong flavor.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://i.ndtvimg.com/i/2015-11/black-pepper_625x350_51446463042.jpg"
+        }
+      ],
+      "category": "Spices",
+      "seller": "SpiceWorld",
+      "stock": 30,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Anaimalai",
+      "city": "coimbatore"
+    },
+    {
+      "id": "14",
+      "name": "Cloves",
+      "price": 450,
+      "description": "Strong and aromatic organic cloves for culinary and medicinal use.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://livezero.hk/cdn/shop/files/The-Spice-Cupboard-Ground-Cloves_1200x.jpg?v=1729575835"
+        }
+      ],
+      "category": "Spices",
+      "seller": "SpiceWorld",
+      "stock": 25,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Madikeri",
+      "city": "Karnataka"
+    },
+    {
+      "id": "15",
+      "name": "Cardamom",
+      "price": 600,
+      "description": "Finest organic cardamom pods with a rich, sweet aroma.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://www.greendna.in/cdn/shop/products/Cardamom_640x.png?v=1560959843"
+        }
+      ],
+      "category": "Spices",
+      "seller": "SpiceWorld",
+      "stock": 20,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Thekkady",
+      "city": "Kerala"
+    },
+    {
+      "id": "31",
+      "name": "Sesame Seeds",
+      "price": 200,
+      "description": "High-quality organic sesame seeds, rich in nutrients.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://static.toiimg.com/thumb/msid-113778376,width-1280,height-720,resizemode-4/113778376.jpg"
+        }
+      ],
+      "category": "Oil Seeds",
+      "seller": "SeedFarm",
+      "stock": 45,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Kangeyam",
+      "city": "Tiruppur",
+      "measureUnit": "kg"
+    },
+    {
+      "id": "32",
+      "name": "Mustard Seeds",
+      "price": 180,
+      "description": "Premium organic mustard seeds, perfect for seasoning and cooking.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://organicmandya.com/cdn/shop/files/MustardSeed_329c2107-12f1-4924-b1cd-8ba6a48c8dce.jpg?v=1719131420&width=1024"
+        }
+      ],
+      "category": "Oil Seeds",
+      "seller": "SeedFarm",
+      "stock": 50,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Udumalaipettai",
+      "city": "Tiruppur",
+      "measureUnit": "kg"
+    },
+    {
+      "id": "33",
+      "name": "Sunflower Seeds",
+      "price": 220,
+      "description": "Organic sunflower seeds, great for snacking and oil extraction.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://www.edibleoilextractionmachine.com/uploads/allimg/20220323/20220323143614.jpg"
+        }
+      ],
+      "category": "Oil Seeds",
+      "seller": "SeedFarm",
+      "stock": 40,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Dharapuram",
+      "city": "Tiruppur"
+    },
+    {
+      "id": "34",
+      "name": "Flax Seeds",
+      "price": 250,
+      "description": "Nutritious organic flax seeds, packed with omega-3 and fiber.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://assets.clevelandclinic.org/transform/99864090-f38d-415d-b2ee-991f79170cd9/flaxseedOilSeeds-1177630853-770x553-1_jpg"
+        }
+      ],
+      "category": "Oil Seeds",
+      "seller": "SeedFarm",
+      "stock": 35,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Palladam",
+      "city": "Tiruppur"
+    },
+    {
+      "id": "35",
+      "name": "Groundnut Seeds",
+      "price": 190,
+      "description": "Fresh organic groundnut seeds, ideal for oil extraction and snacks.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://t3.ftcdn.net/jpg/01/79/18/44/360_F_179184436_oR48wHv6R3fMRB7Lc8xbZNo4szo6sEGW.jpg"
+        }
+      ],
+      "category": "Oil Seeds",
+      "seller": "SeedFarm",
+      "stock": 55,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Avanashi",
+      "city": "Tiruppur"
+    },
+    {
+      "id": "46",
+      "name": "Chicken Breast",
+      "price": 280,
+      "description": "Fresh, boneless chicken breast from free-range chickens.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://images.unsplash.com/photo-1604503468506-a8da13d82791"
+        }
+      ],
+      "category": "meat",
+      "seller": "FreshMeats",
+      "stock": 30,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Velachery",
+      "city": "chennai",
+      "measureUnit": "kg"
+    },
+    {
+      "id": "47",
+      "name": "Mutton",
+      "price": 650,
+      "description": "Premium quality fresh mutton from grass-fed sheep.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://images.unsplash.com/photo-1603048297172-c92544798d5a"
+        }
+      ],
+      "category": "meat",
+      "seller": "FreshMeats",
+      "stock": 25,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Anna Nagar",
+      "city": "chennai"
+    },
+    {
+      "id": "48",
+      "name": "Whole Wheat Bread",
+      "price": 45,
+      "description": "Freshly baked whole wheat bread with no preservatives.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://images.unsplash.com/photo-1549931319-a545dcf3bc73"
+        }
+      ],
+      "category": "bakery",
+      "seller": "HealthyBake",
+      "stock": 40,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "T Nagar",
+      "city": "chennai"
+    },
+    {
+      "id": "49",
+      "name": "Multigrain Croissant",
+      "price": 75,
+      "description": "Flaky multigrain croissants baked fresh daily.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a"
+        }
+      ],
+      "category": "bakery",
+      "seller": "HealthyBake",
+      "stock": 35,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Adyar",
+      "city": "chennai"
+    },
+    {
+      "id": "50",
+      "name": "Mysore Pak",
+      "price": 450,
+      "description": "Traditional ghee-based sweet made with gram flour.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://media.istockphoto.com/id/499045932/photo/mysore-pak.jpg?s=612x612&w=0&k=20&c=RGJzhT4DPJLLqX0LVwhDpNlxD7GtjSyZLguKh8uLAiY="
+        }
+      ],
+      "category": "sweets",
+      "seller": "SweetMakers",
+      "stock": 30,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Mylapore",
+      "city": "chennai"
+    },
+    {
+      "id": "51",
+      "name": "Kaju Katli",
+      "price": 800,
+      "description": "Premium cashew-based sweet with silver foil topping.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://www.foodwalas.com/cdn/shop/files/WhatsAppImage2024-04-07at1.15.55PM.jpg?v=1713758396"
+        }
+      ],
+      "category": "sweets",
+      "seller": "SweetMakers",
+      "stock": 25,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "T Nagar",
+      "city": "chennai"
+    },
+    {
+      "id": "52",
+      "name": "Toor Dal",
+      "price": 160,
+      "description": "Premium quality split pigeon peas, essential for daily cooking.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://thumbs.dreamstime.com/b/split-chickpeas-chana-dal-isolated-black-background-close-up-view-split-chickpeas-also-known-as-chana-dal-toor-dal-357485337.jpg"
+        }
+      ],
+      "category": "Pulses",
+      "seller": "OrganicPulses",
+      "stock": 50,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Tambaram",
+      "city": "chennai"
+    },
+    {
+      "id": "53",
+      "name": "Moong Dal",
+      "price": 140,
+      "description": "Organic split green gram, perfect for soups and curry.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://c1.wallpaperflare.com/preview/115/189/240/daal-chana-lentils-indian.jpg"
+        }
+      ],
+      "category": "Pulses",
+      "seller": "OrganicPulses",
+      "stock": 45,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Chrompet",
+      "city": "chennai"
+    },
+    {
+      "id": "54",
+      "name": "Fish Fillet",
+      "price": 450,
+      "description": "Fresh sea bass fillet, cleaned and ready to cook.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62"
+        }
+      ],
+      "category": "meat",
+      "seller": "FreshMeats",
+      "stock": 20,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Porur",
+      "city": "chennai"
+    },
+    {
+      "id": "55",
+      "name": "Chocolate Cake",
+      "price": 550,
+      "description": "Rich chocolate cake made with organic cocoa powder.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587"
+        }
+      ],
+      "category": "bakery",
+      "seller": "HealthyBake",
+      "stock": 15,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Anna Nagar",
+      "city": "chennai"
+    },
+    {
+      "id": "56",
+      "name": "Mixed Nuts",
+      "price": 450,
+      "description": "Premium blend of cashews, almonds, and pistachios.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://c1.wallpaperflare.com/preview/738/859/810/dried-fruit-mixed-food.jpg"
+        }
+      ],
+      "category": "Snacks",
+      "seller": "SnackWorld",
+      "stock": 40,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Nungambakkam",
+      "city": "chennai"
+    },
+    {
+      "id": "57",
+      "name": "Murruku",
+      "price": 180,
+      "description": "Traditional South Indian crispy snack made with rice and urad dal.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://www.indianhealthyrecipes.com/wp-content/uploads/2021/10/murukku-recipe.jpg"
+        }
+      ],
+      "category": "Snacks",
+      "seller": "SnackWorld",
+      "stock": 35,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "T Nagar",
+      "city": "chennai"
+    },
+    {
+      "id": "58",
+      "name": "Green Tea",
+      "price": 280,
+      "description": "Organic green tea leaves with antioxidant properties.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://c4.wallpaperflare.com/wallpaper/193/220/966/tea-drink-glass-cup-green-leaves-wallpaper-preview.jpg"
+        }
+      ],
+      "category": "Beverages",
+      "seller": "TeaHouse",
+      "stock": 50,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Adyar",
+      "city": "chennai",
+      "measureUnit": "liquid"
+    },
+    {
+      "id": "59",
+      "name": "Coconut Water",
+      "price": 45,
+      "description": "Fresh tender coconut water, naturally refreshing.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://media.post.rvohealth.io/wp-content/uploads/2021/08/coconut-water-1200x628-facebook-1200x628.jpg"
+        }
+      ],
+      "category": "Beverages",
+      "seller": "FreshDrinks",
+      "stock": 30,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Velachery",
+      "city": "chennai",
+      "measureUnit": "liquid"
+    },
+    {
+      "id": "60",
+      "name": "Seer Fish",
+      "price": 850,
+      "description": "Fresh seer fish steaks, cleaned and ready to cook.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYIQGs9sFU9W4AIkAyE_2LyGUr-TBKz090Zym4AyTgENP9Y-2C9R2L4DgE2Bc_bDLzTTU&usqp=CAU"
+        }
+      ],
+      "category": "fish",
+      "seller": "FreshCatch",
+      "stock": 20,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Besant Nagar",
+      "city": "chennai",
+      "measureUnit": "kg"
+    },
+    {
+      "id": "61",
+      "name": "Prawns",
+      "price": 450,
+      "description": "Fresh medium-sized prawns, deveined and cleaned.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://media.istockphoto.com/id/515378098/photo/food-background-frozen-cooked-shrimp-with-ice.jpg?s=612x612&w=0&k=20&c=rlbl7poyZjEhzLALjXL0yILiYxrgm3KB9A8aWc1johA="
+        }
+      ],
+      "category": "fish",
+      "seller": "FreshCatch",
+      "stock": 25,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Thiruvanmiyur",
+      "city": "chennai"
+    },
+    {
+      "id": "62",
+      "name": "Chicken Legs",
+      "price": 320,
+      "description": "Fresh chicken legs from free-range chickens.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://www.bigbasket.com/media/uploads/p/l/40048538_1-fresho-chicken-leg-curry-cut.jpg"
+        }
+      ],
+      "category": "poultry",
+      "seller": "FreshMeats",
+      "stock": 30,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Anna Nagar",
+      "city": "chennai"
+    },
+    {
+      "id": "63",
+      "name": "Country Chicken",
+      "price": 580,
+      "description": "Traditional country chicken, free-range and organic.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://www.bigbasket.com/media/uploads/p/l/40048539_1-fresho-country-chicken-curry-cut.jpg"
+        }
+      ],
+      "category": "poultry",
+      "seller": "FreshMeats",
+      "stock": 15,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "T Nagar",
+      "city": "chennai"
+    },
+    {
+      "id": "65",
+      "name": "Mixture",
+      "price": 120,
+      "description": "Spicy South Indian snack mix with nuts and legumes.",
+      "ratings": 0,
+      "images": [
+        {
+          "image": "https://c0.wallpaperflare.com/preview/524/793/309/india-ranchi-snacks-flavour.jpg"
+        }
+      ],
+      "category": "Snacks",
+      "seller": "SnackWorld",
+      "stock": 45,
+      "numOfReviews": 0,
+      "organic": true,
+      "location": "Porur",
+      "city": "chennai"
+    }
+  ],
+  "productCarousel": [
+    {
+      "id": "1",
+      "name": "Organic Fresh Apples",
+      "price": 3.99,
+      "images": [
+        {
+          "image": "https://c4.wallpaperflare.com/wallpaper/567/218/528/apples-fruit-cut-leaf-wallpaper-preview.jpg"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Bananas",
+      "price": 2.49,
+      "images": [
+        {
+          "image": "https://c4.wallpaperflare.com/wallpaper/484/209/286/bananas-bunch-fruit-wallpaper-preview.jpg"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Strawberries",
+      "price": 4.99,
+      "images": [
+        {
+          "image": "https://www.villagesquare.in/wp-content/uploads/2022/07/Strawberry-01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Spinach",
+      "price": 2.99,
+      "images": [
+        {
+          "image": "https://c1.wallpaperflare.com/preview/158/999/779/bowl-green-healthy-leaf.jpg"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Carrots",
+      "price": 1.99,
+      "images": [
+        {
+          "image": "https://w7.pngwing.com/pngs/720/73/png-transparent-carrot-vegetable-fruit-legume-carrot-food-tomato-onion-thumbnail.png"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Brown Rice",
+      "price": 4.49,
+      "images": [
+        {
+          "image": "https://images.onlymyhealth.com/imported/images/2024/June/26_Jun_2024/mn-brown-rice.jpg"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Quinoa",
+      "price": 5.99,
+      "images": [
+        {
+          "image": "https://c4.wallpaperflare.com/wallpaper/225/574/453/food-grains-quinoa-spoon-wallpaper-preview.jpg"
+        }
+      ]
+    }
+  ],
+  "addresses": [
+    {
+      "id": "1742403992996",
+      "nickname": "Home",
+      "phone": "9384118091",
+      "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+      "city": "Pollachi",
+      "area": "Mahalingapuram",
+      "landmark": "mani",
+      "userId": "1742384965562"
+    },
+    {
+      "id": "1742404486101",
+      "nickname": "Office",
+      "phone": "9345535698",
+      "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+      "city": "Chennai",
+      "area": "Adyar",
+      "landmark": "joe",
+      "userId": "1742380940616"
+    },
+    {
+      "id": "1742404623649",
+      "nickname": "College",
+      "phone": "9384118091",
+      "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+      "city": "Pollachi",
+      "area": "Samathur",
+      "landmark": "mani",
+      "userId": "1742380940616"
+    },
+    {
+      "id": "1742536830074",
+      "nickname": "College",
+      "phone": "9384118091",
+      "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+      "city": "Pollachi",
+      "area": "Samathur",
+      "landmark": "mcet",
+      "userId": "1742384965562"
+    },
+    {
+      "id": "1742542768412",
+      "nickname": "College",
+      "phone": "9384118091",
+      "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+      "city": "Coimbatore",
+      "area": "Gandhipuram",
+      "landmark": "Lm",
+      "userId": "1742380940616"
+    },
+    {
+      "id": "1743494737814",
+      "nickname": "Office",
+      "phone": "9876543210",
+      "address": "MCET, Makinqmpqtti\n",
+      "city": "Chennai",
+      "area": "Anna Nagar",
+      "landmark": "NPT",
+      "userId": "1742384965562"
+    },
+    {
+      "id": "1743494953408",
+      "nickname": "BRo Home",
+      "phone": "1234567890",
+      "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+      "city": "Pollachi",
+      "area": "Mahalingapuram",
+      "landmark": "1212",
+      "userId": "1742384965562"
+    }
+  ],
+  "cart": {
+    "items": []
+  },
+  "orders": [
+    {
+      "id": "1742404003358",
+      "userId": "1742384965562",
+      "username": "mani",
+      "items": [
+        {
+          "id": "5",
+          "name": " Carrots",
+          "price": 40,
+          "quantity": 1,
+          "selectedWeight": "100g",
+          "image": "https://w7.pngwing.com/pngs/720/73/png-transparent-carrot-vegetable-fruit-legume-carrot-food-tomato-onion-thumbnail.png"
+        }
+      ],
+      "totalAmount": 94,
+      "address": {
+        "id": "1742403992996",
+        "nickname": "Home",
+        "phone": "9384118091",
+        "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+        "city": "Pollachi",
+        "area": "Mahalingapuram",
+        "landmark": "mani",
+        "userId": "1742384965562",
+        "deliveryTime": "1pm to 4pm",
+        "deliveryDuration": "Tomorrow"
+      },
+      "status": "pending",
+      "orderDate": "19/03/2025, 22:36:43",
+      "timestamp": "19/03/2025, 22:36:43"
+    },
+    {
+      "id": "1742404494796",
+      "userId": "1742380940616",
+      "username": "joe",
+      "items": [
+        {
+          "id": "1",
+          "name": "Apples",
+          "price": 60,
+          "quantity": 1,
+          "selectedWeight": "100g",
+          "image": "https://c4.wallpaperflare.com/wallpaper/567/218/528/apples-fruit-cut-leaf-wallpaper-preview.jpg"
+        }
+      ],
+      "totalAmount": 116,
+      "address": {
+        "id": "1742404486101",
+        "nickname": "Office",
+        "phone": "9345535698",
+        "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+        "city": "Chennai",
+        "area": "Adyar",
+        "landmark": "joe",
+        "userId": "1742380940616",
+        "deliveryTime": "9am to 12pm",
+        "deliveryDuration": "Tomorrow"
+      },
+      "status": "pending",
+      "orderDate": "19/03/2025, 22:44:54",
+      "timestamp": "19/03/2025, 22:44:54"
+    },
+    {
+      "id": "1742404638196",
+      "userId": "1742380940616",
+      "username": "joe",
+      "items": [
+        {
+          "id": "2",
+          "name": " Bananas",
+          "price": 40,
+          "quantity": 1,
+          "selectedWeight": "100g",
+          "image": "https://c4.wallpaperflare.com/wallpaper/484/209/286/bananas-bunch-fruit-wallpaper-preview.jpg"
+        },
+        {
+          "id": "3",
+          "name": "Strawberries",
+          "price": 80,
+          "quantity": 1,
+          "selectedWeight": "100g",
+          "image": "https://www.villagesquare.in/wp-content/uploads/2022/07/Strawberry-01.jpg"
+        }
+      ],
+      "totalAmount": 182,
+      "address": {
+        "id": "1742404623649",
+        "nickname": "College",
+        "phone": "9384118091",
+        "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+        "city": "Pollachi",
+        "area": "Samathur",
+        "landmark": "mani",
+        "userId": "1742380940616",
+        "deliveryTime": "1pm to 4pm",
+        "deliveryDuration": "Tomorrow"
+      },
+      "status": "pending",
+      "orderDate": "19/03/2025, 22:47:18",
+      "timestamp": "19/03/2025, 22:47:18"
+    },
+    {
+      "id": "1742536719570",
+      "userId": "1742384965562",
+      "username": "mani",
+      "items": [
+        {
+          "id": "62",
+          "name": "Chicken Legs",
+          "price": 128,
+          "quantity": 1,
+          "selectedWeight": "100g",
+          "image": "https://www.bigbasket.com/media/uploads/p/l/40048538_1-fresho-chicken-leg-curry-cut.jpg"
+        },
+        {
+          "id": "3",
+          "name": "Strawberries",
+          "price": 79.60000000000001,
+          "quantity": 2,
+          "selectedWeight": "100g",
+          "image": "https://www.villagesquare.in/wp-content/uploads/2022/07/Strawberry-01.jpg"
+        }
+      ],
+      "totalAmount": 366.20000000000005,
+      "address": {
+        "id": "1742403992996",
+        "nickname": "Home",
+        "phone": "9384118091",
+        "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+        "city": "Pollachi",
+        "area": "Mahalingapuram",
+        "landmark": "mani",
+        "userId": "1742384965562",
+        "deliveryTime": "1pm to 4pm",
+        "deliveryDuration": "Today"
+      },
+      "status": "pending",
+      "orderDate": "21/03/2025, 11:28:39",
+      "timestamp": "21/03/2025, 11:28:39"
+    },
+    {
+      "id": "1742536857826",
+      "userId": "1742384965562",
+      "username": "mani",
+      "items": [
+        {
+          "id": "2",
+          "name": " Bananas",
+          "price": 40,
+          "quantity": 2,
+          "selectedWeight": "100g",
+          "image": "https://c4.wallpaperflare.com/wallpaper/484/209/286/bananas-bunch-fruit-wallpaper-preview.jpg"
+        },
+        {
+          "id": "5",
+          "name": " Carrots",
+          "price": 40,
+          "quantity": 2,
+          "selectedWeight": "100g",
+          "image": "https://w7.pngwing.com/pngs/720/73/png-transparent-carrot-vegetable-fruit-legume-carrot-food-tomato-onion-thumbnail.png"
+        }
+      ],
+      "totalAmount": 226,
+      "address": {
+        "id": "1742536830074",
+        "nickname": "College",
+        "phone": "9384118091",
+        "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+        "city": "Pollachi",
+        "area": "Samathur",
+        "landmark": "mcet",
+        "userId": "1742384965562",
+        "deliveryTime": "4pm to 7pm",
+        "deliveryDuration": "Today"
+      },
+      "status": "pending",
+      "orderDate": "21/03/2025, 11:30:57",
+      "timestamp": "21/03/2025, 11:30:57"
+    },
+    {
+      "id": "1742542830104",
+      "userId": "1742380940616",
+      "username": "joe",
+      "items": [
+        {
+          "id": "2",
+          "name": " Bananas",
+          "price": 40,
+          "quantity": 2,
+          "selectedWeight": "100g",
+          "image": "https://c4.wallpaperflare.com/wallpaper/484/209/286/bananas-bunch-fruit-wallpaper-preview.jpg"
+        },
+        {
+          "id": "4",
+          "name": " Spinach",
+          "price": 60,
+          "quantity": 3,
+          "selectedWeight": "100g",
+          "image": "https://c1.wallpaperflare.com/preview/158/999/779/bowl-green-healthy-leaf.jpg"
+        },
+        {
+          "id": "5",
+          "name": " Carrots",
+          "price": 40,
+          "quantity": 5,
+          "selectedWeight": "100g",
+          "image": "https://w7.pngwing.com/pngs/720/73/png-transparent-carrot-vegetable-fruit-legume-carrot-food-tomato-onion-thumbnail.png"
+        }
+      ],
+      "totalAmount": 556,
+      "address": {
+        "id": "1742404486101",
+        "nickname": "Office",
+        "phone": "9345535698",
+        "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+        "city": "Chennai",
+        "area": "Adyar",
+        "landmark": "joe",
+        "userId": "1742380940616",
+        "deliveryTime": "4pm to 7pm",
+        "deliveryDuration": "Today"
+      },
+      "status": "pending",
+      "orderDate": "21/03/2025, 13:10:30",
+      "timestamp": "21/03/2025, 13:10:30"
+    },
+    {
+      "id": "1742877246098",
+      "userId": "1742384965562",
+      "username": "mani",
+      "items": [
+        {
+          "id": "1",
+          "name": "Apples",
+          "price": 60,
+          "quantity": 1,
+          "selectedWeight": "100g",
+          "image": "https://c4.wallpaperflare.com/wallpaper/567/218/528/apples-fruit-cut-leaf-wallpaper-preview.jpg"
+        }
+      ],
+      "totalAmount": 116,
+      "address": {
+        "id": "1742403992996",
+        "nickname": "Home",
+        "phone": "9384118091",
+        "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+        "city": "Pollachi",
+        "area": "Mahalingapuram",
+        "landmark": "mani",
+        "userId": "1742384965562",
+        "deliveryTime": "4pm to 7pm",
+        "deliveryDuration": "Today"
+      },
+      "status": "pending",
+      "orderDate": "25/03/2025, 10:04:06",
+      "timestamp": "25/03/2025, 10:04:06"
+    },
+    {
+      "id": "1742885973968",
+      "userId": "1742384965562",
+      "username": "mani",
+      "items": [
+        {
+          "id": "34",
+          "name": "Flax Seeds",
+          "price": 100,
+          "quantity": 1,
+          "selectedWeight": "100g",
+          "image": "https://assets.clevelandclinic.org/transform/99864090-f38d-415d-b2ee-991f79170cd9/flaxseedOilSeeds-1177630853-770x553-1_jpg"
+        },
+        {
+          "id": "32",
+          "name": "Mustard Seeds",
+          "price": 72,
+          "quantity": 2,
+          "selectedWeight": "100g",
+          "image": "https://organicmandya.com/cdn/shop/files/MustardSeed_329c2107-12f1-4924-b1cd-8ba6a48c8dce.jpg?v=1719131420&width=1024"
+        },
+        {
+          "id": "5",
+          "name": "Carrots",
+          "price": 100,
+          "quantity": 3,
+          "selectedWeight": "500g",
+          "image": "https://w7.pngwing.com/pngs/720/73/png-transparent-carrot-vegetable-fruit-legume-carrot-food-tomato-onion-thumbnail.png"
+        }
+      ],
+      "totalAmount": 648,
+      "address": {
+        "id": "1742536830074",
+        "nickname": "College",
+        "phone": "9384118091",
+        "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+        "city": "Pollachi",
+        "area": "Samathur",
+        "landmark": "mcet",
+        "userId": "1742384965562",
+        "deliveryTime": "4pm to 7pm",
+        "deliveryDuration": "Tomorrow"
+      },
+      "status": "Cancelled",
+      "orderDate": "25/03/2025, 12:29:33",
+      "timestamp": "25/03/2025, 12:29:33"
+    },
+    {
+      "id": "1743153447650",
+      "userId": "1742384965562",
+      "username": "mani",
+      "items": [
+        {
+          "id": "51",
+          "name": "Kaju Katli",
+          "price": 320,
+          "quantity": 2,
+          "selectedWeight": "100g",
+          "image": "https://www.foodwalas.com/cdn/shop/files/WhatsAppImage2024-04-07at1.15.55PM.jpg?v=1713758396"
+        }
+      ],
+      "totalAmount": 754,
+      "address": {
+        "id": "1742536830074",
+        "nickname": "College",
+        "phone": "9384118091",
+        "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+        "city": "Pollachi",
+        "area": "Samathur",
+        "landmark": "mcet",
+        "userId": "1742384965562",
+        "deliveryTime": "4pm to 7pm",
+        "deliveryDuration": "Today"
+      },
+      "status": "pending",
+      "orderDate": "28/03/2025, 14:47:27",
+      "timestamp": "28/03/2025, 14:47:27"
+    },
+    {
+      "id": "1743153498187",
+      "userId": "1742384965562",
+      "username": "mani",
+      "items": [
+        {
+          "id": "2",
+          "name": "Bananas",
+          "price": 40,
+          "quantity": 1,
+          "selectedWeight": "100g",
+          "image": "https://c4.wallpaperflare.com/wallpaper/484/209/286/bananas-bunch-fruit-wallpaper-preview.jpg"
+        },
+        {
+          "id": "3",
+          "name": "Strawberries",
+          "price": 80,
+          "quantity": 1,
+          "selectedWeight": "100g",
+          "image": "https://www.villagesquare.in/wp-content/uploads/2022/07/Strawberry-01.jpg"
+        }
+      ],
+      "totalAmount": 182,
+      "address": {
+        "id": "1742536830074",
+        "nickname": "College",
+        "phone": "9384118091",
+        "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+        "city": "Pollachi",
+        "area": "Samathur",
+        "landmark": "mcet",
+        "userId": "1742384965562",
+        "deliveryTime": "9am to 12pm",
+        "deliveryDuration": "Tomorrow"
+      },
+      "status": "pending",
+      "orderDate": "28/03/2025, 14:48:18",
+      "timestamp": "28/03/2025, 14:48:18"
+    },
+    {
+      "id": "1743154555647",
+      "userId": "1742384965562",
+      "username": "mani",
+      "items": [
+        {
+          "id": "2",
+          "name": "Bananas",
+          "price": 40,
+          "quantity": 1,
+          "selectedWeight": "100g",
+          "image": "https://c4.wallpaperflare.com/wallpaper/484/209/286/bananas-bunch-fruit-wallpaper-preview.jpg"
+        },
+        {
+          "id": "2",
+          "name": "Bananas",
+          "price": 50,
+          "quantity": 1,
+          "selectedWeight": "250g",
+          "image": "https://c4.wallpaperflare.com/wallpaper/484/209/286/bananas-bunch-fruit-wallpaper-preview.jpg"
+        },
+        {
+          "id": "2",
+          "name": "Bananas",
+          "price": 100,
+          "quantity": 1,
+          "selectedWeight": "500g",
+          "image": "https://c4.wallpaperflare.com/wallpaper/484/209/286/bananas-bunch-fruit-wallpaper-preview.jpg"
+        }
+      ],
+      "totalAmount": 259,
+      "address": {
+        "id": "1742536830074",
+        "nickname": "College",
+        "phone": "9384118091",
+        "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+        "city": "Pollachi",
+        "area": "Samathur",
+        "landmark": "mcet",
+        "userId": "1742384965562",
+        "deliveryTime": "4pm to 7pm",
+        "deliveryDuration": "Tomorrow"
+      },
+      "status": "pending",
+      "orderDate": "28/03/2025, 15:05:55",
+      "timestamp": "28/03/2025, 15:05:55"
+    },
+    {
+      "id": "1743311822645",
+      "userId": "1742384965562",
+      "username": "mani",
+      "items": [
+        {
+          "id": "3",
+          "name": "Strawberries",
+          "price": 199,
+          "quantity": 1,
+          "selectedWeight": "500g",
+          "image": "https://www.villagesquare.in/wp-content/uploads/2022/07/Strawberry-01.jpg"
+        }
+      ],
+      "totalAmount": 269,
+      "address": {
+        "id": "1742403992996",
+        "nickname": "Home",
+        "phone": "9384118091",
+        "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+        "city": "Pollachi",
+        "area": "Mahalingapuram",
+        "landmark": "mani",
+        "userId": "1742384965562",
+        "deliveryTime": "9am to 12pm",
+        "deliveryDuration": "Tomorrow"
+      },
+      "status": "pending",
+      "orderDate": "30/03/2025, 10:47:02",
+      "timestamp": "30/03/2025, 10:47:02"
+    },
+    {
+      "id": "1743494887185",
+      "userId": "1742384965562",
+      "username": "mani",
+      "items": [
+        {
+          "id": "1",
+          "name": "Apples",
+          "price": 75,
+          "quantity": 1,
+          "selectedWeight": "250g",
+          "image": "https://c4.wallpaperflare.com/wallpaper/596/219/680/nature-food-wallpaper-preview.jpg"
+        },
+        {
+          "id": "1",
+          "name": "Apples",
+          "price": 60,
+          "quantity": 2,
+          "selectedWeight": "100g",
+          "image": "https://c4.wallpaperflare.com/wallpaper/596/219/680/nature-food-wallpaper-preview.jpg"
+        },
+        {
+          "id": "2",
+          "name": "Bananas",
+          "price": 40,
+          "quantity": 1,
+          "selectedWeight": "100g",
+          "image": "https://c4.wallpaperflare.com/wallpaper/484/209/286/bananas-bunch-fruit-wallpaper-preview.jpg"
+        },
+        {
+          "id": "3",
+          "name": "Strawberries",
+          "price": 80,
+          "quantity": 1,
+          "selectedWeight": "100g",
+          "image": "https://c1.wallpaperflare.com/preview/579/565/245/fruits-strawberries-healthy-fresh.jpg"
+        },
+        {
+          "id": "14",
+          "name": "Cloves",
+          "price": 180,
+          "quantity": 1,
+          "selectedWeight": "100g",
+          "image": "https://livezero.hk/cdn/shop/files/The-Spice-Cupboard-Ground-Cloves_1200x.jpg?v=1729575835"
+        },
+        {
+          "id": "15",
+          "name": "Cardamom",
+          "price": 1200,
+          "quantity": 1,
+          "selectedWeight": "1kg",
+          "image": "https://www.greendna.in/cdn/shop/products/Cardamom_640x.png?v=1560959843"
+        }
+      ],
+      "totalAmount": 1915,
+      "address": {
+        "id": "1743494737814",
+        "nickname": "Office",
+        "phone": "9876543210",
+        "address": "MCET, Makinqmpqtti\n",
+        "city": "Chennai",
+        "area": "Anna Nagar",
+        "landmark": "NPT",
+        "userId": "1742384965562",
+        "deliveryTime": "4pm to 7pm",
+        "deliveryDuration": "Today"
+      },
+      "status": "pending",
+      "orderDate": "01/04/2025, 13:38:07",
+      "timestamp": "01/04/2025, 13:38:07"
+    },
+    {
+      "id": "1743571467182",
+      "userId": "1742384965562",
+      "username": "mani",
+      "items": [
+        {
+          "id": "1",
+          "name": "Apples",
+          "price": 60,
+          "quantity": 1,
+          "selectedWeight": "100g",
+          "image": "https://c4.wallpaperflare.com/wallpaper/596/219/680/nature-food-wallpaper-preview.jpg"
+        },
+        {
+          "id": "2",
+          "name": "Bananas",
+          "price": 40,
+          "quantity": 1,
+          "selectedWeight": "100g",
+          "image": "https://c4.wallpaperflare.com/wallpaper/484/209/286/bananas-bunch-fruit-wallpaper-preview.jpg"
+        }
+      ],
+      "totalAmount": 160,
+      "address": {
+        "id": "1742403992996",
+        "nickname": "Home",
+        "phone": "9384118091",
+        "address": "16/4 8b,Subbyan Street, Pongaliyur\nKottur",
+        "city": "Pollachi",
+        "area": "Mahalingapuram",
+        "landmark": "mani",
+        "userId": "1742384965562",
+        "deliveryTime": "1pm to 4pm",
+        "deliveryDuration": "Today"
+      },
+      "status": "pending",
+      "orderDate": "02/04/2025, 10:54:27",
+      "timestamp": "02/04/2025, 10:54:27"
+    }
+  ],
+  "reviews": [],
+  "contacts": [
+    {
+      "id": "1743571517623",
+      "username": "mani",
+      "ContactType": "Complaint",
+      "Comment": "No Discount",
+      "timestamp": "04/02/2025, 10:55 AM"
+    }
+  ],
+  "register-users": [
+    {
+      "id": "1742380940616",
+      "mobileNumber": "9999988888",
+      "username": "joe",
+      "email": "joe@gmail.com",
+      "createdAt": "19/03/2025, 16:12:20",
+      "isActive": true,
+      "role": "user",
+      "updatedAt": "04/07/2025, 09:54:28 AM"
+    },
+    {
+      "id": "1742384965562",
+      "mobileNumber": "8888899999",
+      "username": "mani",
+      "email": "mani@gmail.com",
+      "createdAt": "19/03/2025, 17:19:25",
+      "isActive": true,
+      "role": "user",
+      "updatedAt": "03/21/2025, 12:42:43 PM"
+    }
+  ],
+  "login-users": [
+    {
+      "id": "1742381657120",
+      "userId": "1742380940616",
+      "mobileNumber": "9384118091",
+      "username": "joe",
+      "loginTime": "07/04/2025, 09:54:17"
+    },
+    {
+      "id": "1742384965569",
+      "userId": "1742384965562",
+      "mobileNumber": "9999900000",
+      "username": "mani",
+      "loginTime": "22/03/2025, 14:26:33"
+    }
+  ]
+}
